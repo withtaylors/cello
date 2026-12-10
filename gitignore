@@ -1,0 +1,21 @@
+# 비밀정보 — 절대 올리지 않기
+.env
+.env.*
+!.env.example
+
+# clasp (Apps Script 명령줄 도구)를 쓸 때 생기는 개인 설정·로그인 파일
+.clasp.json
+.clasprc.json
+
+# 데이터 내보내기 — 업무 내용이 들어 있을 수 있음
+*.xlsx
+*.csv
+
+# 운영체제·편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (clasp 등을 설치했을 때)
+node_modules/
